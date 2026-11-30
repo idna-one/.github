@@ -9,6 +9,7 @@ Dieses Repo enthält das öffentliche Profil von [github.com/idna-one](https://g
 | `profile/assets/avatar.svg` + `.png` | Avatar der Organisation (1024 × 1024) |
 | `profile/assets/social/` | Vorschaubilder der Repos (1280 × 640), Quelle als SVG |
 | `profile/assets/build.mjs` | erzeugt Avatar und Vorschaubilder neu |
+| `docs/screenshots/` | Screenshots für Pull Requests |
 
 ## Bilder neu erzeugen
 

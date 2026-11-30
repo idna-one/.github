@@ -19,13 +19,25 @@
 
 ## Produkte
 
-| | Produkt | |
-|:---:|---|---|
-| <a href="https://idna-one.de/card"><img src="https://raw.githubusercontent.com/idna-one/.github/main/profile/assets/products/card.svg" alt="" width="48"></a> | **[IDNA-CARD](https://idna-one.de/card)**<br>*Feeling of Sharing* | Digitale Visitenkarten für Selbstständige und Teams. Teilen per Link, QR-Code oder NFC, ohne App für den Empfänger. |
-| <a href="https://idna-one.de/invite"><img src="https://raw.githubusercontent.com/idna-one/.github/main/profile/assets/products/invite.svg" alt="" width="48"></a> | **[IDNA-INVITE](https://idna-one.de/invite)**<br>*Einladen. Persönlich.* | Online-Einladungen mit eigenem Link und der richtigen Anrede für jeden Gast, Zusagen mit einem Klick. Für Geburtstag, Hochzeit und Firmenfeier. |
-| <a href="https://idna-one.de/fuel"><img src="https://raw.githubusercontent.com/idna-one/.github/main/profile/assets/products/fuel.svg" alt="" width="48"></a> | **[IDNA-FUEL](https://idna-one.de/fuel)**<br>*Jeder Liter. Jeder Euro.* | Das digitale Tankbuch für Verbrenner, Hybrid und E-Auto: Verbrauch richtig berechnet, Kosten je Kilometer im Blick. |
-| <a href="https://idna-one.de/seller"><img src="https://raw.githubusercontent.com/idna-one/.github/main/profile/assets/products/seller.svg" alt="" width="48"></a> | **[IDNA-SELLER](https://idna-one.de/seller)**<br>*Verkaufen. Mit deiner eigenen KI.* | Aus Fotos und Stichworten werden fertige eBay-Inserate. Die KI läuft auf dem eigenen Rechner. |
-| <a href="https://idna-one.de/store"><img src="https://raw.githubusercontent.com/idna-one/.github/main/profile/assets/products/store.svg" alt="" width="48"></a> | **[IDNA-STORE](https://idna-one.de/store)**<br>*Alle Tarife auf einen Blick.* | Abos, Einmalkäufe und Team-Staffeln für alle Produkte. |
+### <a href="https://idna-one.de/card"><img src="https://raw.githubusercontent.com/idna-one/.github/main/profile/assets/products/card.svg" alt="" width="32" align="top"></a>&nbsp; [IDNA-CARD](https://idna-one.de/card)
+
+*Feeling of Sharing* · Digitale Visitenkarten für Selbstständige und Teams. Teilen per Link, QR-Code oder NFC, ohne App für den Empfänger.
+
+### <a href="https://idna-one.de/invite"><img src="https://raw.githubusercontent.com/idna-one/.github/main/profile/assets/products/invite.svg" alt="" width="32" align="top"></a>&nbsp; [IDNA-INVITE](https://idna-one.de/invite)
+
+*Einladen. Persönlich.* · Online-Einladungen mit eigenem Link und der richtigen Anrede für jeden Gast, Zusagen mit einem Klick. Für Geburtstag, Hochzeit und Firmenfeier.
+
+### <a href="https://idna-one.de/fuel"><img src="https://raw.githubusercontent.com/idna-one/.github/main/profile/assets/products/fuel.svg" alt="" width="32" align="top"></a>&nbsp; [IDNA-FUEL](https://idna-one.de/fuel)
+
+*Jeder Liter. Jeder Euro.* · Das digitale Tankbuch für Verbrenner, Hybrid und E-Auto: Verbrauch richtig berechnet, Kosten je Kilometer im Blick.
+
+### <a href="https://idna-one.de/seller"><img src="https://raw.githubusercontent.com/idna-one/.github/main/profile/assets/products/seller.svg" alt="" width="32" align="top"></a>&nbsp; [IDNA-SELLER](https://idna-one.de/seller)
+
+*Verkaufen. Mit deiner eigenen KI.* · Aus Fotos und Stichworten werden fertige eBay-Inserate. Die KI läuft auf dem eigenen Rechner.
+
+### <a href="https://idna-one.de/store"><img src="https://raw.githubusercontent.com/idna-one/.github/main/profile/assets/products/store.svg" alt="" width="32" align="top"></a>&nbsp; [IDNA-STORE](https://idna-one.de/store)
+
+*Alle Tarife auf einen Blick.* · Abos, Einmalkäufe und Team-Staffeln für alle Produkte.
 
 ## Grundsätze
 
