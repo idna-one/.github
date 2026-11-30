@@ -1,0 +1,43 @@
+<p align="center">
+  <a href="https://idna-one.de">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/idna-one/.github/main/profile/assets/idna-one-dunkel.svg">
+      <img src="https://raw.githubusercontent.com/idna-one/.github/main/profile/assets/idna-one-hell.svg" alt="IDNA One" width="380">
+    </picture>
+  </a>
+</p>
+
+<h3 align="center">Software, die man gerne teilt.</h3>
+
+<p align="center">
+  Ein Konto für alle IDNA-Produkte · Gehostet in Deutschland · Ohne Tracking
+  <br>
+  <a href="https://idna-one.de"><b>idna-one.de</b></a>
+</p>
+
+<br>
+
+## Produkte
+
+| | Produkt | |
+|:---:|---|---|
+| <a href="https://idna-one.de/card"><img src="https://raw.githubusercontent.com/idna-one/.github/main/profile/assets/products/card.svg" alt="" width="48"></a> | **[IDNA-CARD](https://idna-one.de/card)**<br>*Feeling of Sharing* | Digitale Visitenkarten für Selbstständige und Teams. Teilen per Link, QR-Code oder NFC, ohne App für den Empfänger. |
+| <a href="https://idna-one.de/invite"><img src="https://raw.githubusercontent.com/idna-one/.github/main/profile/assets/products/invite.svg" alt="" width="48"></a> | **[IDNA-INVITE](https://idna-one.de/invite)**<br>*Einladen. Persönlich.* | Online-Einladungen mit eigenem Link und der richtigen Anrede für jeden Gast, Zusagen mit einem Klick. Für Geburtstag, Hochzeit und Firmenfeier. |
+| <a href="https://idna-one.de/fuel"><img src="https://raw.githubusercontent.com/idna-one/.github/main/profile/assets/products/fuel.svg" alt="" width="48"></a> | **[IDNA-FUEL](https://idna-one.de/fuel)**<br>*Jeder Liter. Jeder Euro.* | Das digitale Tankbuch für Verbrenner, Hybrid und E-Auto: Verbrauch richtig berechnet, Kosten je Kilometer im Blick. |
+| <a href="https://idna-one.de/seller"><img src="https://raw.githubusercontent.com/idna-one/.github/main/profile/assets/products/seller.svg" alt="" width="48"></a> | **[IDNA-SELLER](https://idna-one.de/seller)**<br>*Verkaufen. Mit deiner eigenen KI.* | Aus Fotos und Stichworten werden fertige eBay-Inserate. Die KI läuft auf dem eigenen Rechner. |
+| <a href="https://idna-one.de/store"><img src="https://raw.githubusercontent.com/idna-one/.github/main/profile/assets/products/store.svg" alt="" width="48"></a> | **[IDNA-STORE](https://idna-one.de/store)**<br>*Alle Tarife auf einen Blick.* | Abos, Einmalkäufe und Team-Staffeln für alle Produkte. |
+
+## Grundsätze
+
+- **Ein Konto für alles.** Ein Login, alle Produkte, einzeln oder als Paket.
+- **Gehostet in Deutschland.** Ohne Tracking und ohne Werbung.
+- **Datenschutz als Prinzip.** Deine Daten gehören dir.
+
+<br>
+
+<p align="center">
+  <a href="https://idna-one.de">idna-one.de</a> ·
+  <a href="https://idna-one.de/impressum">Impressum</a> ·
+  <a href="https://idna-one.de/datenschutz">Datenschutz</a> ·
+  <a href="mailto:hello@idna-one.de">hello@idna-one.de</a>
+</p>

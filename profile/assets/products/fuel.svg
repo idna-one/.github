@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="idna-fuel">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8a5a15"/>
+      <stop offset="0.5" stop-color="#f0dd8c"/>
+      <stop offset="1" stop-color="#a8781f"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#g)"/>
+  <!-- Zapfsäule: Korpus -->
+  <path d="M17 15a5 5 0 0 1 5-5h10a5 5 0 0 1 5 5v34H17V15Z"
+        fill="none" stroke="#3b2607" stroke-width="4" stroke-linejoin="round"/>
+  <!-- Anzeigefeld -->
+  <rect x="23" y="18" width="8" height="7" rx="1.5" fill="#3b2607"/>
+  <!-- Schlauch und Zapfpistole -->
+  <path d="M37 24h6a4 4 0 0 1 4 4v13a3 3 0 0 0 3 3 3 3 0 0 0 3-3V29l-4-5"
+        fill="none" stroke="#3b2607" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Standfuß -->
+  <path d="M13 53h28" fill="none" stroke="#3b2607" stroke-width="4" stroke-linecap="round"/>
+</svg>
