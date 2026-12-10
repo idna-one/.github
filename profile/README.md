@@ -10,7 +10,7 @@
 <h3 align="center">Software, die man gerne teilt.</h3>
 
 <p align="center">
-  Ein Konto für alle IDNA-Produkte · Gehostet in Deutschland · Ohne Tracking
+  Ein Konto für alle IDNA-Softwareprodukte · Gehostet in Deutschland · Ohne Tracking
   <br>
   <a href="https://idna-one.de"><b>idna-one.de</b></a>
 </p>
@@ -37,11 +37,11 @@
 
 ### <a href="https://idna-one.de/store"><img src="https://raw.githubusercontent.com/idna-one/.github/main/profile/assets/products/store.svg" alt="" width="32" align="top"></a>&nbsp; [IDNA-STORE](https://idna-one.de/store)
 
-*Alle Tarife auf einen Blick.* · Abos, Einmalkäufe und Team-Staffeln für alle Produkte.
+*Shop und Tarife.* · Abos, Einmalkäufe und Team-Staffeln für die Softwareprodukte, dazu 3D-gedruckte Schlüsselanhänger, Aufsteller und Gehäuse. Die Artikel sind nicht in IDNA One oder Premium enthalten und werden einzeln berechnet.
 
 ## Grundsätze
 
-- **Ein Konto für alles.** Ein Login, alle Produkte, einzeln oder als Paket.
+- **Ein Konto für alles.** Ein Login, alle Softwareprodukte, einzeln oder als Paket. Shop-Artikel und Dienstleistungen gibt es einzeln.
 - **Gehostet in Deutschland.** Ohne Tracking und ohne Werbung.
 - **Datenschutz als Prinzip.** Deine Daten gehören dir.
 
